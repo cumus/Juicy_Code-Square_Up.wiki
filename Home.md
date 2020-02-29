@@ -38,3 +38,34 @@
 * Pol Gannau
   * QA
   * Github account: [](https://github.com/)
+
+# Index
+
+
+1. [Game Design Document](https://github.com/JanAdell/Juicy-Code-Games_Project-2/wiki/1.-Game-Design-Document)
+
+2. [User Interface Document](https://github.com/JanAdell/Juicy-Code-Games_Project-2/wiki/2.-User-Interface-Document)
+
+3. [Audio Bible](https://github.com/JanAdell/Juicy-Code-Games_Project-2/wiki/3.-Audio-Bible)
+
+4. [Art Bible](https://github.com/JanAdell/Juicy-Code-Games_Project-2/wiki/4.-Art-Bible)
+
+5. [Tech Design Document](https://github.com/JanAdell/Juicy-Code-Games_Project-2/wiki/5.-Tech-Design-Document)
+
+6. [QA Plan](https://github.com/JanAdell/Juicy-Code-Games_Project-2/wiki/6.-QA-Plan)
+
+7. [Production Plan](https://github.com/JanAdell/Juicy-Code-Games_Project-2/wiki/7.-Production-Plan)
+
+# Social Media
+
+Github: [@juicycodegames](https://github.com/JanAdell/Juicy-Code-Games_Project-2)
+
+Google: JuicyCodeStudio@gmail.com
+
+Facebook: [@juicycodegames](https://www.facebook.com/Juicy-Code-110251897235394/)
+
+Twitter [@juicycodegames](https://twitter.com/JuicyCodeGames)
+
+Instagram [@juicycodegames](https://www.instagram.com/juicycodegames/)
+
+Youtube [@juicycodegames](https://www.youtube.com/channel/UCvtOzr0YiLtN2cmBA6WdB9Q?view_as=subscriber)
