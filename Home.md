@@ -58,6 +58,8 @@
 
 # Social Media
 
+You can find us at any of our socials down below, by following us you'll find our progress in our project. We also encourage and appreciate any suggestions and comments due to improve the game.
+
 Github: [@juicycodegames](https://github.com/JanAdell/Juicy-Code-Games_Project-2)
 
 Google: JuicyCodeStudio@gmail.com
