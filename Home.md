@@ -1,4 +1,4 @@
-# Welcome to Juicy-Code-Games Square up Project
+# Welcome to Juicy-Code-Games Project: Square up  
 
 -Insertar logo
 
