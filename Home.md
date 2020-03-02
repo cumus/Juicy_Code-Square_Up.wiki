@@ -1,6 +1,6 @@
 # Juicy-Code-Games Project: Square up  
 
--Insertar logo
+ WikiResources/ArtBibleIMG/team logo1 sin fondo.png
 
 -Breve sinopsis del videogame
 
