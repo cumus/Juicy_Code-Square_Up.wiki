@@ -1,4 +1,4 @@
-# Juicy-Code-Games Project: Square up  
+# Juicy Code Games Project: Square up  
 ![Logo of the Studio](https://github.com/JanAdell/Juicy-Code-Games_Project-2/blob/master/WikiResources/ArtBibleIMG/team%20logo1%20sin%20fondo.png)
 _`Logo of the Studio`_
  
