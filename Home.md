@@ -3,7 +3,7 @@
 _`Logo of the Studio`_
 
 ![Logo of the Game](https://github.com/JanAdell/Juicy-Code-Games_Project-2/blob/master/WikiResources/ArtBibleIMG/logo1%20lit.png)
-_`Name of the Game`_
+_`Logo of the Game`_
 
 -Breve sinopsis del videogame
 
