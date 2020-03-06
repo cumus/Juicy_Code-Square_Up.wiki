@@ -32,7 +32,7 @@ _`Team Members`_
 
 * Oscar Reguera
   * Audio
-  * Github account: [](https://github.com/)
+  * Github account: [oscarrep](https://github.com/oscarrep)
 
 * Xavier Trillo
   * UI
