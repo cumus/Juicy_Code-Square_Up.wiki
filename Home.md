@@ -1,15 +1,15 @@
 # Juicy Code Games Project: Square up  
-![Logo of the Studio](https://github.com/JanAdell/Juicy-Code-Games_Project-2/blob/master/WikiResources/ArtBibleIMG/team%20logo1%20sin%20fondo.png)
+![Logo of the Studio](https://github.com/JanAdell/Juicy-Code-Games_Project-2/blob/master/WikiResources/Home%20page%20picts/team%20logo1%20sin%20fondo.png)
 _`Logo of the Studio`_
 
-![Logo of the Game](https://github.com/JanAdell/Juicy-Code-Games_Project-2/blob/master/WikiResources/ArtBibleIMG/logo1%20lit.png)
+![Logo of the Game](https://github.com/JanAdell/Juicy-Code-Games_Project-2/blob/master/WikiResources/Home%20page%20picts/logo1%20lit.png)
 _`Logo of the Game`_
 
 -Breve sinopsis del videogame
 
 # Team members
--insertar foto del grupo
-
+![Team Members](https://github.com/JanAdell/Juicy-Code-Games_Project-2/blob/master/WikiResources/Home%20page%20picts/IMG_5071.JPG)
+_`Team Members`_
 * Ruben Sardón
   * Lead
   * Github account: [cumus](https://github.com/cumus)
