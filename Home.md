@@ -40,7 +40,7 @@ _`Team Members`_
 
 * Pol Gannau
   * QA
-  * Github account: [](https://github.com/)
+  * Github account: [PolGannau](https://github.com/PolGannau)
 
 # Index
 
