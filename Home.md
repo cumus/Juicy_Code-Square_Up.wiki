@@ -50,6 +50,7 @@ _`Team Members`_
 
 # Index
 
+0. [Base Game Analisis](https://github.com/PolGannau/Juicy-Code-Games_Project-2/wiki/0.-Base-Game-Analisis---Halo-Wars-2)
 
 1. [Game Design Document](https://github.com/JanAdell/Juicy-Code-Games_Project-2/wiki/1.-Game-Design-Document)
 
