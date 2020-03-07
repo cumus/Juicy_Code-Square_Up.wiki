@@ -5,7 +5,7 @@ Competitive gaming flourished with RTS games as resource management allows the p
 
 # Base Game
 
-image
+![Halo Wars 2](https://store-images.s-microsoft.com/image/apps.53461.13510798886375954.2bd17aeb-ccc6-4036-989d-32d2eba17cb4.5d2d8045-b64c-414b-be60-78bc5c7e85f2)
 
 Halo Wars 2 is a full-blown RTS set within the Halo universe. The player follows a campaign set after the events of Halo 5: Guardians (10th game in the Halo series). Through building bases and amassing armies, players fight off galactic threats.
 
@@ -18,9 +18,11 @@ Halo Wars 2 is a full-blown RTS set within the Halo universe. The player follows
 * **Modes**: Single-player campaign & Multiplayer
 
 ## The Prequel
+
+![Halo Wars](https://http2.mlstatic.com/random-steam-key-halo-wars-definitiva-halo-wars-2-deluxe-D_NQ_NP_860609-MLM29324871966_022019-O.jpg)
+
 Microsoft Studios launched the prequel in 2009, a spin-off from the first-person shooter series. It was developed by Ensemble Studios who shut down after development; but, the game was a commercial success and they planned a story for a sequel before its closure. In 2014, 343 Industries approached Creative Assembly (Total War developers) and began developing Halo Wars 2.
 
-image
 
 ## Plot & Narrative
 The game is set in 2559 and a dormant ally spaceship receives a distress signal and sends scouts to investigate the source.
