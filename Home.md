@@ -5,7 +5,11 @@ _`Logo of the Studio`_
 ![Logo of the Game](https://github.com/JanAdell/Juicy-Code-Games_Project-2/blob/master/WikiResources/Home%20page%20picts/logo1%20lit.png)
 _`Logo of the Game`_
 
--Breve sinopsis del videogame
+## Synopsis of the videogame
+
+The game focuses on the latest mission, find Pentalia, the queen who controls the invading swarm and take her down.The gameplay reflects the situation Orberus is experiencing. The goal is to reject the constant attacks suffered by the Spherian people by developing a strategy that allows combat and resource-gathering for the manufacture of new units, while trying to figure out where Pentalia is.
+
+To do this, the player will have to learn how to manage their troops, defeat the hordes of enemies who behold their base and get the necessary resources to, at the end of the game, defeat the final boss, saving the universe from the Pentakilian threat.
 
 # Team members
 ![Team Members](https://github.com/JanAdell/Juicy-Code-Games_Project-2/blob/master/WikiResources/Home%20page%20picts/IMG_5071.JPG)
