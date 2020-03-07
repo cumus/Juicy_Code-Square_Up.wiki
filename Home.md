@@ -74,3 +74,11 @@ Twitter [@juicycodegames](https://twitter.com/JuicyCodeGames)
 Instagram [@juicycodegames](https://www.instagram.com/juicycodegames/)
 
 Youtube [@juicycodegames](https://www.youtube.com/channel/UCvtOzr0YiLtN2cmBA6WdB9Q?view_as=subscriber)
+
+## License
+
+![License](https://github.com/JanAdell/Juicy-Code-Games_Project-2/blob/master/WikiResources/Home%20page%20picts/license.PNG)
+_`License`_
+
+Check out our full license in the following link: [Full License](https://raw.githubusercontent.com/PolGannau/Juicy-Code-Games_Project-2/master/LICENSE)
+
