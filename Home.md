@@ -11,6 +11,12 @@ The game focuses on finding Pentalia, the queen who controls the invading swarm 
 
 To do this, the player will have to learn how to manage their troops, defeat the hordes of enemies who behold their base and get the necessary resources to, at the end of the game, defeat the final boss, saving the universe from the Pentakilian threat.
 
+**Our home planet, Orberus, has been under constant attack from the Kilian race in their attempts at invasion.**
+
+**In a last attemt to stop the Kilian invasion, the Spherians send a special unit to the enemy backlines in order to track and put and end to their queen, Pentalia.**
+
+**Build a base and hold your position as you hold off the kilian troops and open the way towards the mind of the invasion, so Orberus has a last chance at salvation.**
+
 # Team members
 ![Team Members](https://github.com/JanAdell/Juicy-Code-Games_Project-2/blob/master/WikiResources/Home%20page%20picts/IMG_5071.JPG)
 _`Team Members`_
