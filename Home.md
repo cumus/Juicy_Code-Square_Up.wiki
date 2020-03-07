@@ -11,7 +11,7 @@ _`Logo of the Game`_
 
 **In a last attemt to stop the Kilian invasion, the Spherians send a special unit to the enemy backlines in order to track and put and end to their queen, Pentalia.**
 
-**Build a base and hold your position as you hold off the kilian troops and open the way towards the mind of the invasion, so Orberus has a last chance at salvation.**
+**Build a base and hold your position as you repel the kilian troops and open the way towards the mind of the invasion, so Orberus has a last chance at salvation.**
 
 # Team members
 ![Team Members](https://github.com/JanAdell/Juicy-Code-Games_Project-2/blob/master/WikiResources/Home%20page%20picts/IMG_5071.JPG)
