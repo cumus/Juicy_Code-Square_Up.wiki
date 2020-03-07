@@ -7,10 +7,6 @@ _`Logo of the Game`_
 
 ## Synopsis of the videogame
 
-The game focuses on finding Pentalia, the queen who controls the invading swarm and take her down.The gameplay reflects the situation Orberus is experiencing. The goal is to reject the constant attacks suffered by the Spherian people by developing a strategy that allows combat and resource-gathering for the manufacture of new units, while trying to figure out where Pentalia is.
-
-To do this, the player will have to learn how to manage their troops, defeat the hordes of enemies who behold their base and get the necessary resources to, at the end of the game, defeat the final boss, saving the universe from the Pentakilian threat.
-
 **Our home planet, Orberus, has been under constant attack from the Kilian race in their attempts at invasion.**
 
 **In a last attemt to stop the Kilian invasion, the Spherians send a special unit to the enemy backlines in order to track and put and end to their queen, Pentalia.**
