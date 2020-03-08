@@ -7,6 +7,9 @@ _`Logo of the Game`_
 
 ## Synopsis of the videogame
 
+![Cover page of the Game](https://github.com/PolGannau/Juicy-Code-Games_Project-2/blob/master/WikiResources/ArtBibleIMG/Portada.jpg)
+_`Cover page of the Game`_
+
 **Our home planet, Orberus, has been under constant attack from the Kilian race in their attempts at invasion.**
 
 **In a last attemt to stop the Kilian invasion, the Spherians send a special unit to the enemy backlines in order to track and put and end to their queen, Pentalia.**
