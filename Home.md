@@ -2,7 +2,7 @@
 ![Logo of the Studio](https://github.com/JanAdell/Juicy-Code-Games_Project-2/blob/master/WikiResources/Home%20page%20picts/team%20logo1%20sin%20fondo.png)
 _`Logo of the Studio`_
 
-![Logo of the Game](https://github.com/JanAdell/Juicy-Code-Games_Project-2/blob/master/WikiResources/Home%20page%20picts/logo1%20lit.png)
+![Logo of the Game](https://github.com/PolGannau/Juicy-Code-Games_Project-2/blob/master/WikiResources/ArtBibleIMG/logo1%20lit.png)
 _`Logo of the Game`_
 
 ## Synopsis of the videogame
