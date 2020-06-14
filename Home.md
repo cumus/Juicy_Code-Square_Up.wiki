@@ -77,11 +77,13 @@ Github: [@juicycodegames](https://github.com/JanAdell/Juicy-Code-Games_Project-2
 
 Facebook: [@juicycodegames](https://www.facebook.com/Juicy-Code-110251897235394/)
 
-Twitter [@juicycodegames](https://twitter.com/JuicyCodeGames)
+Twitter: [@juicycodegames](https://twitter.com/JuicyCodeGames)
 
-Instagram [@juicycodegames](https://www.instagram.com/juicycodegames/)
+Instagram: [@juicycodegames](https://www.instagram.com/juicycodegames/)
 
-Youtube [@juicycodegames](https://www.youtube.com/channel/UCvtOzr0YiLtN2cmBA6WdB9Q?view_as=subscriber)
+Youtube: [@juicycodegames](https://www.youtube.com/channel/UCvtOzr0YiLtN2cmBA6WdB9Q?view_as=subscriber)
+
+WebPage: [Square Up!](https://cumus.github.io/Juicy_Code-Square_Up/)
 
 For a more detailed info feel free to contact us via e-mail at: JuicyCodeStudio@gmail.com
 
